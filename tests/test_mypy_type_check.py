@@ -12,7 +12,8 @@ SUBPACKAGE_LIST = [
     "PathPlanning",
     "PathTracking",
     "SLAM",
-    "InvertedPendulum"
+    "InvertedPendulum",
+    "FrictionBlock",
 ]
 
 
